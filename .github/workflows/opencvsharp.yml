@@ -134,6 +134,7 @@ jobs:
           cmake \
             -D CMAKE_INSTALL_PREFIX="${{ github.workspace }}/opencvsharp/build" \
             -D OpenCV_DIR="$OpenCV_DIR" \
+            -D CMAKE_POLICY_VERSION_MINIMUM=3.5 \
             "$@" \
             ../src
         EOS
