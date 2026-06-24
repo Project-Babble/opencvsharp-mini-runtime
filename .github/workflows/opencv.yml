@@ -20,7 +20,7 @@ env:
     -D BUILD_PERF_TESTS=OFF
     -D BUILD_TESTS=OFF
     -D BUILD_JAVA=OFF
-    -D WITH_GSTREAMER=ON
+    -D WITH_GSTREAMER=OFF
     -D WITH_DSHOW=ON
     -D WITH_AVFOUNDATION=ON
     -D WITH_ADE=OFF
@@ -81,7 +81,7 @@ jobs:
             cat <<'EOS'
             set -eux
             sudo apt update
-            sudo apt install -y libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev gstreamer1.0-plugins-good libunwind-dev
+            sudo apt install -y libunwind-dev
         EOS
           )
         elif [[ "${{ matrix.os }}" == "osx" ]]; then
